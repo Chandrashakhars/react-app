@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "public", "public", "{9896391A-77C4-E5E9-CC98-4ECD0252CFAE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Contoso.School.Api", "public\Contoso.School.Api\Contoso.School.Api.csproj", "{9D4E6417-9528-6353-B48E-1694D2E64EE4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleWebApp", "public\SampleWebApp1\SampleWebApp.csproj", "{FFB6FEAC-9DBB-56AE-D311-1AF52549A81C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9D4E6417-9528-6353-B48E-1694D2E64EE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D4E6417-9528-6353-B48E-1694D2E64EE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D4E6417-9528-6353-B48E-1694D2E64EE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D4E6417-9528-6353-B48E-1694D2E64EE4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFB6FEAC-9DBB-56AE-D311-1AF52549A81C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFB6FEAC-9DBB-56AE-D311-1AF52549A81C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFB6FEAC-9DBB-56AE-D311-1AF52549A81C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFB6FEAC-9DBB-56AE-D311-1AF52549A81C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9D4E6417-9528-6353-B48E-1694D2E64EE4} = {9896391A-77C4-E5E9-CC98-4ECD0252CFAE}
+		{FFB6FEAC-9DBB-56AE-D311-1AF52549A81C} = {9896391A-77C4-E5E9-CC98-4ECD0252CFAE}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {213581E4-6A28-4831-BF31-003EC7266627}
+	EndGlobalSection
+EndGlobal

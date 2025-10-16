@@ -1,0 +1,101 @@
+@baseUrl = https://localhost:7214
+
+### Health Check
+GET {{baseUrl}}/api/health
+
+### Get all students
+GET {{baseUrl}}/api/students
+
+### Get student by ID
+GET {{baseUrl}}/api/students/1
+
+### Get all states
+GET {{baseUrl}}/api/locations/states
+
+### Get all cities
+GET {{baseUrl}}/api/locations/cities
+
+### Get cities by state ID
+GET {{baseUrl}}/api/locations/cities?stateId=1
+
+### Get cities for a specific state
+GET {{baseUrl}}/api/locations/states/1/cities
+
+### Create a new student
+POST {{baseUrl}}/api/students
+Content-Type: application/json
+
+{
+  "fullName": "John Doe",
+  "email": "john.doe@example.com",
+  "phone": "1234567890",
+  "classId": 10,
+  "birthDate": "2005-05-15",
+  "address": "123 Main Street",
+  "cityId": 1,
+  "stateId": 1
+}
+
+### Update student
+PUT {{baseUrl}}/api/students/1
+Content-Type: application/json
+
+{
+  "studentId": 1,
+  "fullName": "John Doe Updated",
+  "email": "john.doe.updated@example.com",
+  "phone": "9876543210",
+  "classId": 11,
+  "birthDate": "2005-05-15",
+  "address": "456 Updated Street",
+  "cityId": 2,
+  "stateId": 1
+}
+
+### Delete student
+DELETE {{baseUrl}}/api/students/1
+
+### Test validation - Invalid class ID
+POST {{baseUrl}}/api/students
+Content-Type: application/json
+
+{
+  "fullName": "Invalid Student",
+  "email": "invalid@example.com",
+  "phone": "1234567890",
+  "classId": 15,
+  "birthDate": "2005-05-15",
+  "address": "123 Test Street",
+  "cityId": 1,
+  "stateId": 1
+}
+
+### Test validation - Invalid phone number
+POST {{baseUrl}}/api/students
+Content-Type: application/json
+
+{
+  "fullName": "Invalid Phone Student",
+  "email": "invalid.phone@example.com",
+  "phone": "123456789",
+  "classId": 10,
+  "birthDate": "2005-05-15",
+  "address": "123 Test Street",
+  "cityId": 1,
+  "stateId": 1
+}
+
+### Test validation - Invalid birth date
+POST {{baseUrl}}/api/students
+Content-Type: application/json
+
+{
+  "fullName": "Invalid Date Student",
+  "email": "invalid.date@example.com",
+  "phone": "1234567890",
+  "classId": 10,
+  "birthDate": "1999-12-31",
+  "address": "123 Test Street",
+  "cityId": 1,
+  "stateId": 1
+}
